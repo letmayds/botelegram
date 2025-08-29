@@ -57,6 +57,7 @@
             $fin = document.querySelector("#fin"),
             $radio = document.querySelector("#radio"),
             $enviar = document.querySelector("#enviar");
+        /*
         document.addEventListener("DOMContentLoaded", () => {
 
             const rutasEnBase64 = new URLSearchParams(window.location.search).get("rutas");
@@ -75,14 +76,15 @@
                 }
             }
         });
+        */
         $enviar.addEventListener("click", () => {
             // Enviar datos de vuelta al bot
             const payload = JSON.stringify({
-                idRutaOrigen: parseInt($rutaOrigen.value),
-                idRutaDestino: parseInt($rutaDestino.value),
+                //idRutaOrigen: parseInt($rutaOrigen.value),
+                //idRutaDestino: parseInt($rutaDestino.value),
                 inicio: $inicio.value,
                 fin: $fin.value,
-                radio: $radio.valueAsNumber,
+                //radio: $radio.valueAsNumber,
                 dias: ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"].filter(nombreDia => {
                     const $elemento = document.querySelector("#" + nombreDia);
                     return $elemento.checked;
